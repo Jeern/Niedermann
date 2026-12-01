@@ -4,6 +4,7 @@ date: 2009-03-18T01:00:00+01:00
 draft: false
 aliases:
     - /2009/03/18/TheMissingLinqWhatIsLinqReally.aspx
+    - /2009/03/18/the-missing-linq-/-what-is-linq-really-/
 ---
 What is Linq ? You probably think you know the answer, Linq is after all already quite dated. Well in my experience chances are you only know part of the story. Most of the people I have met have a slight misconception of Linq which limits their use of this great technology.
 
@@ -21,7 +22,7 @@ But what is Linq really then ? If you look at an old fashioned SQL query
 SELECT SomeColumn FROM SomeTable
 ```
 
-You query relational data (SomeTable), and in return you get relational data (A set containing SomeColumn). With Linq you have much more power. You can query anything that implements the IEnumerable<XXX> interface, and you can return one or more .NET objects of any type.
+You query relational data (SomeTable), and in return you get relational data (A set containing SomeColumn). With Linq you have much more power. You can query anything that implements the `IEnumerable<XXX>` interface, and you can return one or more .NET objects of any type.
 
 So therefore I think it is much more productive to look at Linq as a means to transform data. In some ways Linq can replace XSLT, I am no XSLT expert but I would guess that you can always write a Linq expression to replace any XSLT transformation, as long as you work in a .NET assembly. Of course an XML document can refer directly to an XSLT transformation, which is not possible with Linq.
 

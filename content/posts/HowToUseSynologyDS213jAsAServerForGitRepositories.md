@@ -33,13 +33,13 @@ This is a rundown of what I should have done.
 	chown -R gituser somerepo.git
 
 1. You can now clone the repo from your prefered Git client – using ssh.
-btw. When using ssh you should access it via full path. I.e. ssh://gituser@<servername or ip>/volume<x>/gitrepo/somerepo.git
+btw. When using ssh you should access it via full path. I.e. `ssh://gituser@<servername or ip>/volume<x>/gitrepo/somerepo.git`
 
 Of these steps (not) upgrading to DSM 4.3 was most costly because nothing anywhere indicated that I could only use GIT server after upgrading.
 
 I also had problems changing ownership of files. Turned out I just needed to login to putty as root. Probably just basic linux knowledge that I do not have.
 
-Same goes for the ssh path. I naturally thought the path would be the same as for https i.e. without the /volume<x> part.
+Same goes for the ssh path. I naturally thought the path would be the same as for https i.e. without the `/volume<x>` part.
 
 So basicly it works now, although I still have to decide on the security part.
 

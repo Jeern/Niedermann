@@ -1,6 +1,6 @@
 {{ define "main" -}}
 <div class="posts">
-{{ range where .Data.Pages "Type" "posts" -}}
+{{ range where site.RegularPages "Type" "posts" -}}
 <div class="post">
   <h1 class="post-title">
     {{ if gt (sub now.Year .Date.Year) 7 }}

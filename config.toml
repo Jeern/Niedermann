@@ -1,8 +1,7 @@
 baseURL = "https://www.niedermann.dk"
-languageCode = "en-us"
+locale = "en-us"
 title = "Jesper\r\nNiedermann"
 theme = "hyde"
-pygmentsCodefences = true
 enableRobotsTXT = true
 enableEmoji = true
 

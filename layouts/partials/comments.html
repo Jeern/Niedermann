@@ -5,7 +5,7 @@
   {{ range $commentfiles }}
     {{ if eq .Name $entryId }}
       {{ $.Scratch.Add "hasComments" 1 }}
-      {{ range sort ($comments := (index $.Site.Data.comments $entryId)) "date" }}
+      {{ range sort ($comments := (index hugo.Data.comments $entryId)) "date" }}
 <div>
   <p>{{ .body | markdownify }}</p>
   <div>
@@ -22,11 +22,5 @@
     {{ end }}
   {{ end }}
 
-  {{ if lt (sub now.Year .Date.Year) 2 }}
-    {{ if eq ($.Scratch.Get "hasComments") 0 }}
-      <p>Be the first to comment.</p>
-    {{ end }}
-  {{ else }}
-    <p>Comments closed.</p>
-  {{ end }}
+  <p>Comments closed.</p>
   
