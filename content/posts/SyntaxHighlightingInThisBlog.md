@@ -18,7 +18,7 @@ SyntaxHighlighter is nice because it has support for multiple languages, and it 
 
 I chose to add the Javascript in the scripts folder of my blog, and the SyntaxHighlighter.css file in template folder.
 
-Know I could easily add the required code in the bottom of my homeTemplate.blogTemplate file, immediately before the closing <body> tag, like so:
+Know I could easily add the required code in the bottom of my homeTemplate.blogTemplate file, immediately before the closing `</body>` tag, like so:
 
 
 ```html

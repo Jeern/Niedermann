@@ -19,7 +19,7 @@ But apparently there are few weird bugs in GAX/GAT 2010. One I run into all the 
 > Unable to read the project file 'Something.csproj'.
 > 
 > C:\Something\Something\Something.csproj(354,3): The imported project
-> "C:\Microsoft.Practices.RecipeFramework.Build.targets" was not found. Confirm that the path in the <Import> declaration 
+> "C:\Microsoft.Practices.RecipeFramework.Build.targets" was not found. Confirm that the path in the `<Import>` declaration 
 > is correct, and that the file exists on disk.
 
 Which happens when I try to open a Guidance Automation solution.

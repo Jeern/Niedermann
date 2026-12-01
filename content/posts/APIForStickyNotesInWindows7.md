@@ -5,7 +5,7 @@ draft: false
 aliases:
     - /2009/11/13/APIForStickyNotesInWindows7.aspx
 ---
-In the [Day View]({{<ref "/Windows7ContestFinished.md">}}) project I needed to open a Windows 7 Sticky Note programmatically and write to it. Unfortunately I found out that there is not an API for the Sticky Notes application. At least not a managed one.
+In the [Day View]({{<ref "/posts/Windows7ContestFinished.md">}}) project I needed to open a Windows 7 Sticky Note programmatically and write to it. Unfortunately I found out that there is not an API for the Sticky Notes application. At least not a managed one.
 
 So I had to fake it and make my own API. I have made a small class that basicly uses Process.Start to open the program, and SendKeys to write to the Note.
 
